@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.log
+
+# Generated designs and working files; may be used by another running client.
+/output/
+
+# Local settings and credentials.
+.env
+.env.*
+!.env.example
+.mcp.json
+.claude/
+.codex/
+.cursor/
+
+# Keep the local upstream checkout metadata out of this repository.
+/bridge/.git/
+
+.DS_Store
+Thumbs.db
+*.swp
